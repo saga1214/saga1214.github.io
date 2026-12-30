@@ -2,7 +2,7 @@
 
 개인 학술 홈페이지: [saga1214.github.io](https://saga1214.github.io/)
 
-Last Update: 2026.10.20
+Last Update: 2026.12.30
 
 ## 로컬 실행
 
