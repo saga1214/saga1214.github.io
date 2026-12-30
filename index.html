@@ -40,8 +40,8 @@
   </div>
   <div class="bio">
     <p>I am a <strong>Ph.D. candidate in Electrical and Computer Engineering</strong> at Seoul National University, advised by <a href="http://ailab.snu.ac.kr/" target="_blank" rel="noopener">Prof. Sungroh Yoon</a>.</p>
-    <p>My research focuses on <strong>spoken dialogue systems</strong> and <strong>diffusion language models (Diffusion LMs)</strong>, with the goal of making generated outputs faithful to their context. I study how models use dialogue history, reference text, and language cues, and develop <strong>context-aware guidance</strong> to shape their influence on generation.</p>
-    <p>I am particularly interested in <strong>which context to emphasize, where to apply guidance, and how strongly to apply it</strong>. This connects context-faithful spoken responses, controllable text editing, and language-specific accent guidance in code-switched speech.</p>
+    <p>My research focuses on <strong>spoken dialogue systems</strong>, <strong>speech synthesis</strong>, and <strong>diffusion language models (Diffusion LMs)</strong>. I study how generative models use dialogue history, reference text, and language cues, and develop <strong>context-aware guidance</strong> to make their outputs more faithful to the intended context.</p>
+    <p>I am particularly interested in <strong>controllable generation and efficient inference</strong>, spanning context-aware spoken responses, personalized and code-switching text-to-speech, and diffusion-based text generation and editing.</p>
     <p>Previously, I received my M.S. from the Graduate School of Data Science and my B.S. in Electrical and Computer Engineering at Seoul National University.</p>
   </div>
   <a class="text-link" href="#research">Explore my research <span aria-hidden="true">→</span></a>
@@ -49,20 +49,39 @@
 <section id="research" class="page" aria-labelledby="research-title"><div class="wrap">
   <p class="eyebrow">Research &amp; Publications</p>
   <h2 id="research-title">Guiding how context shapes generation.</h2>
-  <p class="sub">Spoken dialogue systems and Diffusion LMs, connected through context-aware guidance.</p>
+  <p class="sub">Spoken dialogue systems, speech synthesis, and diffusion language models, connected through controllable and efficient generation.</p>
   <div class="ri-grid">
     <article class="ri-card"><div class="ri-media"><img src="assets/images/research_interactive.svg" alt="Illustration of a person having a multi-turn spoken conversation with a voice assistant" width="240" height="240"></div><div class="ri-body"><h3>Spoken Dialogue Systems</h3><p>Models that understand and respond in speech for natural, multi-turn conversations. Research challenges include remembering dialogue history and using it to generate coherent responses.</p></div></article>
     <article class="ri-card"><div class="ri-media"><img src="assets/images/research_diffusion_lm.svg" alt="Illustration of text generation through iterative denoising of masked tokens" width="240" height="240"></div><div class="ri-body"><h3>Diffusion Language Model</h3><p>An alternative to autoregressive generation using continuous or discrete diffusion. Topics include parallel decoding, iterative refinement, and controllable text generation and editing.</p></div></article>
     <article class="ri-card"><div class="ri-media"><img src="assets/images/research_context.svg" alt="Illustration of dialogue, reference text, and language context guiding generation" width="240" height="240"></div><div class="ri-body"><h3>Context Guidance</h3><p>Methods that steer text and speech generation using dialogue history, reference text, or language cues, helping outputs remain faithful to the relevant information and constraints.</p></div></article>
   </div>
-  <div class="section-heading"><h2>Publications</h2><span class="count">11 papers</span></div>
+  <div class="section-heading"><h2>Publications</h2><span class="count">14 papers</span></div>
   <p class="note">* Equal contribution. † Corresponding author.</p>
   <div class="filters" role="group" aria-label="Publication filter">
     <button type="button" data-filter="selected" aria-pressed="false">Selected <span>4</span></button>
-    <button type="button" data-filter="all" aria-pressed="true">All <span>11</span></button>
+    <button type="button" data-filter="all" aria-pressed="true">All <span>14</span></button>
   </div>
   <p id="publication-status" class="sr-only" role="status" aria-live="polite"></p>
-  <div id="publication-list"><article class="pub" data-date="2026-10" data-selected="true">
+  <div id="publication-list">
+<article class="pub" data-date="2027-02" data-selected="false">
+<h4><a href="https://arxiv.org/abs/2612.26137" rel="noopener noreferrer" target="_blank">TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models</a></h4>
+<p class="authors"><a href="https://scholar.google.com/citations?user=9nz-j8sAAAAJ" rel="noopener noreferrer" target="_blank">Dongjin Lee</a>, <strong>Che Hyun Lee</strong>, <a href="https://scholar.google.com/citations?user=Bphl_fIAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Sungroh Yoon</a><sup>†</sup></p>
+<p class="venue"><span class="badge">AAAI 2027</span><span class="badge b-award">Oral</span><span class="vtext">AAAI Conference on Artificial Intelligence</span><span class="plinks"><a href="https://arxiv.org/abs/2612.26137" rel="noopener noreferrer" target="_blank">arXiv</a><a href="https://github.com/mmjinn/TideCache" rel="noopener noreferrer" target="_blank">code</a></span></p>
+<p class="pdesc">Enables training-free KV caching for efficient diffusion language model inference under dynamic token insertion and deletion.</p>
+</article>
+<article class="pub" data-date="2026-12-07" data-selected="false">
+<h4><a href="https://arxiv.org/abs/2612.10637" rel="noopener noreferrer" target="_blank">SONATINE: Spatial Audio Understanding via Tool-Integrated Reasoning in Audio LLMs</a></h4>
+<p class="authors"><a href="https://scholar.google.com/citations?user=I_zF2U0AAAAJ" rel="noopener noreferrer" target="_blank">Donghun Kang</a>, <strong>Che Hyun Lee</strong>, <a href="https://scholar.google.com/citations?user=XCA8UIQAAAAJ" rel="noopener noreferrer" target="_blank">Sangkwon Park</a>, <a href="https://scholar.google.com/citations?user=uOsAPtcAAAAJ" rel="noopener noreferrer" target="_blank">Youngho Cho</a>, <a href="https://scholar.google.com/citations?user=gxNOJPEAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Jiheum Yeom</a>, Junho Kim, <a href="https://scholar.google.com/citations?user=4ojbJpoAAAAJ" rel="noopener noreferrer" target="_blank">Heeseung Kim</a><sup>†</sup>, <a href="https://scholar.google.com/citations?user=Bphl_fIAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Sungroh Yoon</a><sup>†</sup></p>
+<p class="venue"><span class="badge">Preprint</span><span class="vtext">arXiv preprint, 2026</span><span class="plinks"><a href="https://arxiv.org/abs/2612.10637" rel="noopener noreferrer" target="_blank">arXiv</a></span></p>
+<p class="pdesc">Enables spatial audio understanding in audio LLMs through adaptive temporal window selection and tool-integrated reasoning.</p>
+</article>
+<article class="pub" data-date="2026-10-13" data-selected="false">
+<h4><a href="https://arxiv.org/abs/2610.17838" rel="noopener noreferrer" target="_blank">Beyond Fixed Targets: On-Policy One-Shot Speaker Personalization for Autoregressive Text-To-Speech Models</a></h4>
+<p class="authors"><a href="https://scholar.google.com/citations?user=XCA8UIQAAAAJ" rel="noopener noreferrer" target="_blank">Sangkwon Park</a>, <strong>Che Hyun Lee</strong>, <a href="https://scholar.google.com/citations?user=4ojbJpoAAAAJ" rel="noopener noreferrer" target="_blank">Heeseung Kim</a><sup>†</sup>, <a href="https://scholar.google.com/citations?user=Bphl_fIAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Sungroh Yoon</a><sup>†</sup></p>
+<p class="venue"><span class="badge">Preprint</span><span class="vtext">arXiv preprint, 2026</span><span class="plinks"><a href="https://arxiv.org/abs/2610.17838" rel="noopener noreferrer" target="_blank">arXiv</a></span></p>
+<p class="pdesc">Improves one-shot speaker personalization in autoregressive TTS through on-policy training while preserving speech intelligibility.</p>
+</article>
+<article class="pub" data-date="2026-10" data-selected="true">
 <h4><a href="https://arxiv.org/abs/2609.01016" rel="noopener noreferrer" target="_blank">Phrase-Localized Language-Contrastive Guidance: Training-Free Localized Accent Control for Code-Switching Text-to-Speech</a></h4>
 <p class="authors"><strong>Che Hyun Lee</strong>, <a href="https://scholar.google.com/citations?user=XCA8UIQAAAAJ" rel="noopener noreferrer" target="_blank">Sangkwon Park</a>, <a href="https://scholar.google.com/citations?user=I_zF2U0AAAAJ" rel="noopener noreferrer" target="_blank">Donghun Kang</a>, <a href="https://dongwook.me/" rel="noopener noreferrer" target="_blank">Dongwook Lee</a>, <a href="https://scholar.google.com/citations?user=uOsAPtcAAAAJ" rel="noopener noreferrer" target="_blank">Youngho Cho</a>, <a href="https://scholar.google.com/citations?user=4ojbJpoAAAAJ" rel="noopener noreferrer" target="_blank">Heeseung Kim</a><sup>†</sup>, <a href="https://scholar.google.com/citations?user=Bphl_fIAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Sungroh Yoon</a><sup>†</sup></p>
 <p class="venue"><span class="badge">EMNLP 2026</span><span class="badge b-award">Oral</span><span class="vtext">Conference on Empirical Methods in Natural Language Processing (Main)</span><span class="plinks"><a href="https://saga1214.github.io/PhraseLocalizedLCG/" rel="noopener noreferrer" target="_blank">project</a><a href="https://arxiv.org/abs/2609.01016" rel="noopener noreferrer" target="_blank">arXiv</a><a href="https://github.com/saga1214/PhraseLocalizedLCG" rel="noopener noreferrer" target="_blank">code</a><a href="https://github.com/saga1214/PhraseLocalizedLCG/tree/main/benchmark" rel="noopener noreferrer" target="_blank">dataset</a></span></p>
